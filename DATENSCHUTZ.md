@@ -1,11 +1,11 @@
-# Datenschutzerklärung — Rryma TV
+# Datenschutzerklärung — ArjoIPTV
 
 **Stand:** 20. Dezember 2026  
 **Verantwortlich:** ARJO LAB ([arjolab.ch](https://arjolab.ch))
 
 ## 1. Grundsatz
 
-Rryma TV ist ein reiner IPTV-Player ohne eigene Sender oder Inhalte, ohne Werbung, ohne Tracking und ohne Analyse- oder Werbedienste.
+ArjoIPTV ist ein reiner IPTV-Player ohne eigene Sender oder Inhalte, ohne Werbung, ohne Tracking und ohne Analyse- oder Werbedienste.
 
 ## 2. Lokale Speicherung
 

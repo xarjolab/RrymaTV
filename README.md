@@ -1,14 +1,31 @@
-# Rryma TV
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="bilder/logo-dunkel.svg">
+    <img src="bilder/logo-hell.svg" alt="ArjoIPTV" width="420">
+  </picture>
+</h1>
 
-**Dein Fernsehen. Im Fluss.**
+**Dein Fernsehen. Deine Quellen.**
 
-Rryma TV ist ein minimalistischer, moderner IPTV-Player für **macOS**, **iPhone**, **iPad**, **Apple TV**, **Google TV** und **Samsung TV** — entwickelt von [ARJO LAB](https://arjolab.ch).
+ArjoIPTV ist ein minimalistischer, moderner IPTV-Player für **macOS**, **iPhone**, **iPad**, **Apple TV**, **Google TV** und **Samsung TV** — entwickelt von [ARJO LAB](https://arjolab.ch).
 
 > **Hinweis:** Dieses Repository enthält **keinen Quellcode**, sondern ausschliesslich Produktinformationen, Dokumentation, Datenschutzhinweise und künftige Releases/Auto-Updates.
 
+## Einblick
+
+![Startseite auf dem iPad](bilder/ipad-jetzt.png)
+
+| Live TV | Filme und Serien |
+|---|---|
+| ![Live TV auf dem iPad](bilder/ipad-live.png) | ![Filme und Serien auf dem iPad](bilder/ipad-filme.png) |
+
+<img src="bilder/iphone-jetzt.png" alt="Startseite auf dem iPhone" width="260">
+
+<sub>Alle gezeigten Sender, Sendungen und Filme sind frei erfunden. ArjoIPTV liefert keine Inhalte mit.</sub>
+
 ## Grundsätze
 
-- **Keine Inhalte:** Rryma TV liefert keine Sender, Filme oder Serien mit.
+- **Keine Inhalte:** ArjoIPTV liefert keine Sender, Filme oder Serien mit.
 - **Eigene Quellen:** Unterstützt Xtream Codes und M3U-Playlists — du gibst deine eigenen Zugangsdaten ein.
 - **Datenschutz:** Keine Werbung, kein Tracking, keine Analyse. Zugangsdaten liegen lokal und verschlüsselt auf deinem Gerät.
 
@@ -37,6 +54,11 @@ Künftige Installationsdateien erscheinen unter [Releases](../../releases/latest
 
 - [Datenschutzerklärung](DATENSCHUTZ.md)
 - [Änderungsprotokoll](CHANGELOG.md)
+- [Lizenzen von Drittkomponenten](LIZENZEN.md)
+
+## Lizenz
+
+© 2026 ARJO LAB, alle Rechte vorbehalten, siehe [LICENSE](LICENSE). Für Komponenten Dritter gelten deren eigene Lizenzen.
 
 ---
 
